@@ -1,0 +1,9 @@
+period,kind,line_count,missing_customer_lines
+full_month,credit,8356,164
+full_month,nonpositive_price,2432,2399
+full_month,other_code,2901,1053
+full_month,sale,502695,123600
+outside_full_months,credit,348,1
+outside_full_months,nonpositive_price,53,53
+outside_full_months,other_code,94,22
+outside_full_months,sale,25030,7788
